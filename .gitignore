@@ -31,3 +31,18 @@ htmlcov/
 
 # Logs
 *.log
+
+# Build artifacts
+build/
+dist/
+
+# Local databases
+*.db
+*.sqlite3
+
+# Vector DB (Pinecone local cache/index files, if added later)
+.pinecone/
+*.pinecone
+
+# Personal notes
+zz_notes/
